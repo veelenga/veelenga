@@ -16,9 +16,11 @@ Building scalable systems and efficient infrastructure with a passion for clean 
 - **[JSON:API Payload Explorer](https://github.com/veelenga/jsonapi-payload-explorer)** - Preview, search and inspect JSON:API payloads
 
 ### Learning & hobbies
+- **[WhatMakesItTick](https://whatmakesittick.github.io/)** - Interactive 3D explainers of how things work
 - **[Yodex](https://veelenga.github.io/yodex/)** - Interview quiz generator
 - **[GCCG](https://veelenga.github.io/gccg/)** - GitHub Contributions Calendar Games
 - **[Phrase Bridge](https://github.com/veelenga/phrase-bridge)** - Language learning with daily AI-generated phrases
+- **[Strava Wind Overlay](https://github.com/veelenga/strava-wind-overlay)** - Chrome extension that draws a Windy-style wind layer on Strava maps
 - **[Prompt Garmin Workout](https://github.com/veelenga/prompt-garmin-workout)** - Create Garmin workouts with generative AI
 - **[ZWO Generator](https://github.com/veelenga/zwo-generator)** - Create Zwift workouts with generative AI
 - **[Zwiftpower Race Replay](https://github.com/veelenga/zwiftpower-race-replay)** - Replay Zwift races
