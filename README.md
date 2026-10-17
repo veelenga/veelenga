@@ -16,6 +16,7 @@ Building scalable systems and efficient infrastructure with a passion for clean 
 - **[JSON:API Payload Explorer](https://github.com/veelenga/jsonapi-payload-explorer)** - Preview, search and inspect JSON:API payloads
 
 ### Learning & hobbies
+- **[Literkowo](https://veelenga.github.io/literkowo/)** - Typing adventure for kids: learn to touch type in Polish or English by beating word monsters in a 3D world
 - **[WhatMakesItTick](https://whatmakesittick.github.io/)** - Interactive 3D explainers of how things work
 - **[Literkowo](https://github.com/veelenga/literkowo)** - A typing adventure for kids
 - **[Yodex](https://veelenga.github.io/yodex/)** - Interview quiz generator
