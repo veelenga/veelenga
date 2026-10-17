@@ -17,6 +17,7 @@ Building scalable systems and efficient infrastructure with a passion for clean 
 
 ### Learning & hobbies
 - **[WhatMakesItTick](https://whatmakesittick.github.io/)** - Interactive 3D explainers of how things work
+- **[Literkowo](https://github.com/veelenga/literkowo)** - A typing adventure for kids
 - **[Yodex](https://veelenga.github.io/yodex/)** - Interview quiz generator
 - **[GCCG](https://veelenga.github.io/gccg/)** - GitHub Contributions Calendar Games
 - **[Phrase Bridge](https://github.com/veelenga/phrase-bridge)** - Language learning with daily AI-generated phrases
