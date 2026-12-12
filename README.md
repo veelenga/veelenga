@@ -44,7 +44,10 @@ Building scalable systems and efficient infrastructure with a passion for clean 
 ## Achievements
 
 <a href="https://digitalcredential.stanford.edu/check/78F8829AF82C6C27CFC937B29AB76DE579F3B1A6DA553FD27B0883EC50F29960Und5OEdhTllybkJoeFRmSjBXRmhUd1EwYnFKeUtSek1nZmxMaU1vZGxKa2dDSHJD">
-  <img src="https://ipfs2.bcdiploma.com/ipfs/QmY4rfTmMXt2Ly1FHkPr9JVWgX1Kr6fcHv98ygdXGHSTCf" alt="Stanford Certificate" width="200"/>
+  <img src="https://ipfs2.bcdiploma.com/ipfs/QmY4rfTmMXt2Ly1FHkPr9JVWgX1Kr6fcHv98ygdXGHSTCf" alt="Stanford Certificate" height="200"/>
+</a>
+<a href="https://coursera.org/verify/professional-cert/CH7DJMQ18ZEF">
+  <img src="https://images.credly.com/size/340x340/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" alt="Google AI Professional Certificate" height="200"/>
 </a>
 
 ## 📫 Let's Connect
